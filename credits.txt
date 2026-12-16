@@ -1,0 +1,4 @@
+reef.jpg: https://images.unsplash.com/photo-1510414842594-a61c69b5ae57
+lake.jpg: https://images.unsplash.com/photo-1470770841072-f978cf4d019e
+mist.jpg: https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05
+tide.mp4 and tide.jpg: https://videos.pexels.com/video-files/6942716/6942716-hd_1920_1080_25fps.mp4
